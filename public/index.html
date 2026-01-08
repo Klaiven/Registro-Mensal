@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Registro Mensal</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 min-h-screen p-6">
+
+  <div class="max-w-3xl mx-auto space-y-8">
+
+    <!-- Cadastro -->
+    <div class="bg-white p-6 rounded shadow">
+      <h2 class="text-xl font-semibold mb-4">Novo Registro</h2>
+
+      <form id="form" class="grid gap-4">
+        <input id="descricao" type="text" placeholder="Descrição"
+          class="border p-2 rounded" required>
+
+        <input id="data" type="date"
+          class="border p-2 rounded" required>
+
+        <input id="hora" type="time"
+          class="border p-2 rounded" required>
+
+        <button
+          class="bg-blue-600 text-white py-2 rounded hover:bg-blue-700">
+          Salvar
+        </button>
+      </form>
+    </div>
+
+    <!-- Consulta -->
+    <div class="bg-white p-6 rounded shadow">
+      <h2 class="text-xl font-semibold mb-4">Consulta por Mês</h2>
+
+      <input id="mesFiltro" type="month"
+        class="border p-2 rounded mb-4">
+
+      <div id="resultado" class="space-y-4"></div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
